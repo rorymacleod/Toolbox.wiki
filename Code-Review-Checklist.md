@@ -8,9 +8,21 @@ These checks should be implemented as part of the build and enforced automatical
 
 # Database Schema
 
-- All strings have a fixed length, unless there is a genuine reason to use `nvarchar(max)`.
-- Foreign keys are indexed.
-- The `down` migration completely reverses the `up` **with no data loss**.
+All strings have a fixed length, unless there is a genuine reason to use `nvarchar(max)`.
+
+```cs
+[StringLength(200)]
+public string CustomerName { get; set; }
+```
+
+Foreign keys are indexed.
+
+```cs
+[Index]
+public Company Employer { get; set; }
+```
+
+The `down` migration completely reverses the `up` **with no data loss**.
 
 # Entities
 
