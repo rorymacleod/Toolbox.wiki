@@ -1,5 +1,20 @@
 Any application that is not a throwaway Proof of Concept deserves a comprehensive suite of automated tests.
 
+# Acceptance tests
+
+Acceptance tests take the customer's requirements, expressed as acceptance criteria, and maps them to automated tests that execute the application from end-to-end. For a web application, this might involve using tools like Cypress or Selenium to open a browser. For a web API, the tests might make HTTP calls to the endpoints. 
+
+## Test class structure
+
+## Test environment
+
+## Test isolation
+
+
+
+
+***
+
 # Unit tests
 
 ## Definition
@@ -24,6 +39,5 @@ Integration tests act on the use cases that are the entry points to the applicat
 
 
 
-# Acceptance tests
 
 # Smoke tests
