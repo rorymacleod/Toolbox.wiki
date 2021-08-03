@@ -42,3 +42,4 @@ These checks should be implemented as part of the build and enforced automatical
   - The most important details that identify the type of message come first.
   - The wording is clear, but terse.
   - Similar message types use similar wording.
+- There should be a single log entry for any successful action that changes the system's state.
