@@ -1,3 +1,29 @@
+Code reviews and pull requests are **optional**, and all developers have the permissions to push directly to any branch. Partly, this is to support trunk-based development, but it is also because **code reviews, as practiced on many projects, are a waste of time that generate little-to-no value.**
+
+## Small changes do not benefit from being reviewed
+
+## Most changes should be low-impact
+
+## Reviews should be reserved for high-impact changes
+
+## Code review structure
+
+## What to look for as a reviewer
+
+## How to know if this is working
+
+* All developers should understand what is expected of them in terms of patterns and coding standards. They should be trusted to work day-to-day without direct supervision or the need to have all changes approved.
+* Developers should feel empowered to request a code review whenever they feel that they, or the team, would benefit.
+* Reviewers are allowed sufficient time to familiarise themselves with the changes before the group call.
+* Reviewers are not obligated to participate in every review, but there are enough reviewers to provide meaningful feedback and have the authority to make design decisions.
+* The author understands what is expected of them in terms of leading the review.
+* Reviews are not so frequent as to take significant development time away from the team.
+* Reviews are frequent enough to catch high-impact changes.
+* Code reviews are felt overall to be providing value to the team.
+
+***
+
+
 There must be no blanket code review policy that requires reviews on all changes. Such a policy leads to low-to-zero value reviews, rubber-stamping, and is not compatible with trunk-based development. An established team should have a good understanding of how code is expected to be written, and what patterns and standards are to be applied. New developers joining the team should have these expectations explained to them and given extra supervision as they get up to speed. Beyond that, developers should be trusted to get on with the work.
 
 Small, trivial changes do not need to be reviewed. Examples would include one-line bug fixes, typo fixes, documentation, or applying the teams agreed coding conventions. Requiring code reviews in these cases is a waste of time - there is no meaningful review that could be given. Because they are low value, developers don't want to interrupt their work to approve them, so they wait for hours or days and become bottlenecks. Because the review process is a bottleneck, developers are discouraged from making these types of changes in the first place (missing an opportunity to improve code quality), or they get rolled into a larger, unrelated, review (making that review more difficult).
