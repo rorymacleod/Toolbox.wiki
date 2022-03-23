@@ -1,3 +1,50 @@
+The way code reviews are commonly practiced is an example of cargo-cult programming, where rituals are performed with no understanding of how they work or what benefits are supposed to come from them.
+
+Good code reviews should:
+- Share knowledge across the team of new features, coding patterns, and critical bugs.
+- Allow the team to discuss and agree on new coding standards.
+- Support new developers in learning the team's coding standards.
+
+Instead, the code reviews practiced by many teams:
+- Only involve one reviewer.
+- Focus on individual opinions and do not produce agreements on standards.
+- Apply feedback to code after it has been written.
+
+As such, these code reviews are providing little-to-no value.
+
+# Code Review Anti-Patterns
+
+## Blanket policy requires all changes to be reviewed
+
+Requiring all changes to be reviewed means that there is going to be a high number of PRs, causing frequent interruptions for the developers who are being asked to perform the reviews. The number of interruptions only increases as the team becomes more productive or grows in size. 
+
+More frequent PRs turn them into a chore, and discourages developers from participating in reviews. The same one or two developers may well take on the work of reviewing all the PRs, feeling that it allows the rest of the team to "get on with work". (It is telling that reviewing PRs is not considered "real work").
+
+Making PRs a chore, and allowing them to fall on one or two reviewers, leads to PRs being left open for an extended period of time, perhaps several days, until someone prompts the team to clear out the backlog. Those prompts become a repeating feature of the team chat. In the meantime, the team's workflow is impacted by not having all the latest code integrated into the main branch.
+
+To try to reduce the frequency of PRs, developers will make each PR larger, often submitting only one PR when a feature is completed. The larger a PR is, and the more unrelated changes it contains, the harder it is to perform a meaningful review, but the team is actively discouraged from submitting smaller, more self-contained, changes. 
+
+Finally, a blanket policy for code reviews also means that many of these interruptions will be for changes that are trivial - a one line change, a CSS fix, a logic bug.
+
+## No agreement on what standards are being applied.
+
+Rubber-stamping
+
+Nit-picking
+
+Inconsistent outcomes across reviewers.
+
+## Only one reviewer required.
+
+Differing opinions
+
+No shared lessons or agreements
+
+No "whole team", team division
+
+
+# Recommendations
+
 Code reviews and pull requests are **optional**, and all developers have the permissions to push directly to any branch. Partly, this is to support trunk-based development, but it is also because **code reviews, as practiced on many projects, are a waste of time that generate little-to-no value.**
 
 ## Small changes do not benefit from being reviewed
